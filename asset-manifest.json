@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/Typing-Study-Game/static/css/main.92ccf4b7.css",
+    "main.js": "/Typing-Study-Game/static/js/main.30eb9d82.js",
+    "static/js/453.daad97e4.chunk.js": "/Typing-Study-Game/static/js/453.daad97e4.chunk.js",
+    "static/media/game-music-1.mp3": "/Typing-Study-Game/static/media/game-music-1.26b06bbda8fb80dbe785.mp3",
+    "static/media/game-music-3.mp3": "/Typing-Study-Game/static/media/game-music-3.73d40e924ba85b63bfa0.mp3",
+    "static/media/game-music-2.mp3": "/Typing-Study-Game/static/media/game-music-2.2a4e63cddb6cad52f2aa.mp3",
+    "static/media/gameover.wav": "/Typing-Study-Game/static/media/gameover.1a57357ccc3ee512e95f.wav",
+    "static/media/correct.wav": "/Typing-Study-Game/static/media/correct.f22569842dcdee5b8c7f.wav",
+    "static/media/lose-life.ogg": "/Typing-Study-Game/static/media/lose-life.7c9470e1743af9d05c0f.ogg",
+    "index.html": "/Typing-Study-Game/index.html",
+    "main.92ccf4b7.css.map": "/Typing-Study-Game/static/css/main.92ccf4b7.css.map",
+    "main.30eb9d82.js.map": "/Typing-Study-Game/static/js/main.30eb9d82.js.map",
+    "453.daad97e4.chunk.js.map": "/Typing-Study-Game/static/js/453.daad97e4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.92ccf4b7.css",
+    "static/js/main.30eb9d82.js"
+  ]
+}
