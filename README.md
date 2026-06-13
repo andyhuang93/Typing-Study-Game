@@ -23,6 +23,7 @@ array: A list that stores multiple values
 
 Website link: https://andyhuang93.github.io/Typing-Study-Game/
 
+
 Music Credits:
 All music provided by NoCopyrightSounds (NCS)
 
